@@ -205,7 +205,8 @@ A premium, animation-rich UI (dark/glassmorphism, teal–electric accent, displa
 
 **Routes**
 - `/` — a full cinematic **landing page** (hero, trust marquee, overview, security, services gallery, numbers, footer) that leads into the app.
-- `/tour` — an interactive **bank virtual tour**: explore 10 real-photo locations (entrance, reception, banking hall, teller counters, consultation, meeting rooms, corporate, ATM, lounge) via clickable hotspots, a preview gallery, prev/next + back controls, plus About / Services / Departments / Facilities / Contact sections. Images are bundled under `client/public/tour/` (Unsplash, offline — swap any file to use your own photography).
+- `/` and `/tour` — an **immersive bank environment** (the homepage): one full-screen spatial scene you move through, not stacked cards. Mouse **look-around** parallax, **walk-through** navigation between 10 real-photo spaces (push-in transitions), interactive **objects** (ATM, desks, counters) that reveal their name on hover and open an in-place **detail panel** on click, a **wayfinder** to jump anywhere, and back/prev/next controls. Images are bundled under `client/public/tour/` (Unsplash, offline — swap any file to use your own photography). Components: `tour/Environment.tsx`, `tour/Navbar.tsx`, `tour/data.ts`.
+- `/landing` — the earlier cinematic marketing landing page (kept, not primary).
 - `/login` — animated split sign-in.
 - `/app/*` — the banking app (dashboard, transfer, statements, support, profile, admin).
 - `/solutions` — the hidden cheat-sheet.

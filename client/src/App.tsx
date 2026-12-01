@@ -23,8 +23,9 @@ function Protected({ children }: { children: JSX.Element }) {
 export default function App() {
   return (
     <Routes>
-      <Route path="/" element={<Landing />} />
+      <Route path="/" element={<Tour />} />
       <Route path="/tour" element={<Tour />} />
+      <Route path="/landing" element={<Landing />} />
       <Route path="/login" element={<Login />} />
       <Route path="/app" element={<Protected><Dashboard /></Protected>} />
       <Route path="/app/transfer" element={<Protected><Transfer /></Protected>} />
